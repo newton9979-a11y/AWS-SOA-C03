@@ -488,3 +488,5 @@ cancel before creation.
 -   [Amazon CloudFront](https://aws.amazon.com/cloudfront/)
 -   [AWS Well-Architected
     Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
+------------------------------------------------------------------------
+![AWS Global Infrastructure](a_clean_colorful_infographic_poster_in_portrait_a.png)
