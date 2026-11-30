@@ -489,4 +489,4 @@ cancel before creation.
 -   [AWS Well-Architected
     Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
 ------------------------------------------------------------------------
-![AWS Global Infrastructure](a_clean_colorful_infographic_poster_in_portrait_a.png)
+![AWS Global Infrastructure](images/day01_a_clean_colorful_infographic_poster_in_portrait_a.png)
