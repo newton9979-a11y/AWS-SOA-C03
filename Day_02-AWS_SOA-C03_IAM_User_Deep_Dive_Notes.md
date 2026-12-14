@@ -506,3 +506,7 @@ done.
 
 **Next topic:** IAM security -- MFA, access keys, credential rotation,
 and AWS Security Token Service (STS).
+
+-----------------------------------------------------------------------
+![AWS Global Infrastructure](images/Day-02-AWS IAM User – SOA-C03 Study Notes.png)
+
