@@ -508,5 +508,7 @@ done.
 and AWS Security Token Service (STS).
 
 -----------------------------------------------------------------------
-![AWS Global Infrastructure](images/Day-02-AWS IAM User – SOA-C03 Study Notes.png)
+## AWS IAM User – Study Infographic
+
+![AWS IAM User – SOA-C03 Study Notes](images/Day-02-AWS-IAM-User-SOA-C03-Study-Notes.png)
 
