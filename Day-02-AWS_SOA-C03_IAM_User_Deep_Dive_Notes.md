@@ -6,7 +6,7 @@
 **Status:** In progress\
 **Purpose:** Exam preparation and practical DevOps understanding
 
-![AWS IAM User – SOA-C03 Study Notes](images/Day-02-AWS-IAM-User-SOA-C03-Study-Notes.png)
+
 
 ------------------------------------------------------------------------
 
@@ -508,3 +508,6 @@ done.
 
 **Next topic:** IAM security -- MFA, access keys, credential rotation,
 and AWS Security Token Service (STS).
+
+
+![AWS IAM User – SOA-C03 Study Notes](images/Day-02-AWS-IAM-User-SOA-C03-Study-Notes.png)
