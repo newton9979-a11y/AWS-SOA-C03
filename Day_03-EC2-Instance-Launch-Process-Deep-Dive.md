@@ -557,3 +557,5 @@ Use official AWS documentation to verify service behavior and exam-relevant deta
 - [ ] Answer practice questions and revise incorrect answers.
 
 **Progress:** Keep Day 03 marked as *In Progress* until the study and practical work are complete.
+
+![Day 03 – AWS EC2 Launch Process Cheat Sheet](images/Day-03-AWS%20EC2%20Launch%20Process%20Cheat%20Sheet.png)
